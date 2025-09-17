@@ -1,0 +1,8 @@
+name = "cloudfare-worker"
+main = "src/index.ts"
+compatibility_date = "2025-09-17"
+account_id = "6b1764a872689e0d415b2f561a9961c6"
+
+[vars]
+
+
